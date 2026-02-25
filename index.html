@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea Bootstrap - Grid & Components</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Estilo extra para visualizar mejor las columnas */
+        .row { margin-bottom: 2rem; }
+        .col-custom { padding: 20px; border: 1px solid #dee2e6; background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Mi Pagina Web Bootstrap</a>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+
+        <div class="row">
+            <div class="col-md-3 col-custom">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p>
+            </div>
+            <div class="col-md-4 col-custom">
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+            <div class="col-md-5 col-custom">
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-md-7 col-custom">
+                <button class="btn btn-success w-100">Botón Éxito (Verde)</button>
+            </div>
+            <div class="col-md-5 col-custom">
+                <button class="btn btn-warning w-100">Botón Alerta (Amarillo)</button>
+            </div>
+        </div>
+
+
+        <div class="row text-center">
+            <div class="col-md-4 col-custom">
+                <p><small>Borde Redondeado</small></p>
+                <img src="https://i.pinimg.com/736x/0f/4f/75/0f4f7591631117fcccbe271ddc016f8e.jpg" class="rounded img-fluid" alt="Imagen redondeada">
+            </div>
+            <div class="col-md-4 col-custom">
+                <p><small>Borde Circular</small></p>
+                <img src="https://media.istockphoto.com/id/1335988384/es/foto/laguna-de-quilotoa-regi%C3%B3n-de-quito-ecuador.jpg?s=612x612&w=0&k=20&c=fB-v9zNNm8l42_NnZgYiKAPSXBvEKAfaXGe1QpooVqU=" class="rounded-circle img-fluid" alt="Imagen circular">
+            </div>
+            <div class="col-md-4 col-custom">
+                <p><small>Borde Thumbnail</small></p>
+                <img src="https://media.viajando.travel/p/03210e2b8ac9602d33213d40b9e30596/adjuntos/251/imagenes/000/370/0000370869/1200x675/smart/puyojpg.jpg" class="img-thumbnail img-fluid" alt="Imagen thumbnail">
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
